@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Démonstration des Événements JavaScript</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Démonstration des Événements JavaScript</h1>
+            <p class="subtitle">Explorez et testez différents types d'événements en temps réel</p>
+        </header>
+        
+        <div class="main-content">
+            <section class="events-section">
+                <h2 class="section-title">Événements Disponibles</h2>
+                <div class="events-grid" id="eventsGrid">
+                    <!-- Les cartes d'événements seront générées dynamiquement -->
+                </div>
+            </section>
+            
+            <section class="demo-section">
+                <h2 class="section-title">Zone de Test</h2>
+                <div class="demo-area" id="demoArea">
+                    <p>Sélectionnez un événement pour commencer à tester</p>
+                </div>
+                <div class="event-info" id="eventInfo">
+                    <!-- Les informations sur l'événement sélectionné seront affichées ici -->
+                </div>
+            </section>
+        </div>
+        
+        <section class="logs-section">
+            <h2 class="section-title">Journal des Événements</h2>
+            <div class="logs-container" id="logsContainer">
+                <!-- Les logs d'événements seront affichés ici -->
+            </div>
+            <button class="clear-logs" id="clearLogs">Effacer les logs</button>
+        </section>
+        
+        <footer>
+            <p>Créé pour la session de Live Coding - Événements JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
