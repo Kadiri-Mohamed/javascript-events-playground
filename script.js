@@ -272,8 +272,16 @@ function setupMouseEventsDemo(event) {
     const handler = (e) => {
         logEvent(event.id, `${event.name} déclenché sur le bouton`);
 
-        // Afficher les coordonnées pour les événements de souris
-        if (e.type.includes('mouse')) {
+        // Afficher les coordonnées et informations pour tous les événements de souris
+        if (event.id === 'click') {
+            coordinates.textContent = `Clic détecté! Coordonnées: X=${e.clientX}, Y=${e.clientY}, Date: ${new Date().toLocaleTimeString()}`;
+        } else if (event.id === 'dblclick') {
+            coordinates.textContent = `Double-clic détecté! Coordonnées: X=${e.clientX}, Y=${e.clientY}`;
+        } else if (event.id === 'mousedown') {
+            coordinates.textContent = `Souris enfoncée! Coordonnées: X=${e.clientX}, Y=${e.clientY}, Date: ${new Date().toLocaleTimeString()}`;
+        } else if (event.id === 'mouseup') {
+            coordinates.textContent = `Souris relâchée! Coordonnées: X=${e.clientX}, Y=${e.clientY}, Date: ${new Date().toLocaleTimeString()}`;
+        } else if (e.type.includes('mouse')) {
             coordinates.textContent = `Coordonnées: X=${e.clientX}, Y=${e.clientY}`;
         }
     };
